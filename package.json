@@ -1,0 +1,25 @@
+{
+  "name": "bonkswap-amm-integration",
+  "version": "1.0.0",
+  "description": "BONKswap AMM integration",
+  "main": "amm.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node example-get-quote.ts",
+    "example": "ts-node simple-quote-example.ts",
+    "swap-instructions": "ts-node create-swap-instructions.ts",
+    "simple-swap": "ts-node simple-swap-instructions.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.1",
+    "@solana/spl-token": "^0.4.13",
+    "@solana/web3.js": "^1.98.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
